@@ -111,6 +111,8 @@ languages["hip"]="c++"
 languages["h"]="c++"  #ambiguous
 languages["hpp"]="c++"
 languages["cu"]="c++"
+languages["cc"]="c++"
+languages["cpp"]="c++"
 
 for map in "${languages_override[@]}"; do
     ext="${map%%=*}"
